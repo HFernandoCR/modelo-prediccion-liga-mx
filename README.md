@@ -59,8 +59,8 @@ Si no tienes Python instalado, descárgalo desde [python.org](https://www.python
 ### 1. Clonar o descargar el repositorio
 
 ```bash
-git clone https://github.com/HFernandoCR/modelo-prediccopm-liga-mx.git
-cd modelo-prediccopm-liga-mx
+git clone https://github.com/HFernandoCR/modelo-prediccion-liga-mx.git
+cd modelo-prediccion-liga-mx
 ```
 
 ### 2. Crear entorno virtual (IMPORTANTE)
@@ -84,7 +84,7 @@ source venv/bin/activate
 
 **Verificación:** Después de activar, deberías ver `(venv)` al inicio de tu línea de comandos:
 ```
-(venv) C:\Users\...\modelo-prediccopm-liga-mx>
+(venv) C:\Users\...\modelo-prediccion-liga-mx>
 ```
 
 ### 3. Instalar dependencias
@@ -125,7 +125,7 @@ Esto te regresa a tu entorno Python normal. Para volver a trabajar en el proyect
 ## Estructura del Proyecto
 
 ```
-modelo-prediccopm-liga-mx/
+modelo-prediccion-liga-mx/
 │
 ├── modelo_poisson/              # Módulo principal del modelo
 │   ├── __init__.py             # Exporta ModeloPoissonFutbol
