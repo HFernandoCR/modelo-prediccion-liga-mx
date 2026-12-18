@@ -1,5 +1,7 @@
 # Modelo de Predicción para Liga MX
 
+[![CI](https://github.com/HFernandoCR/modelo-prediccion-liga-mx/actions/workflows/ci.yml/badge.svg)](https://github.com/HFernandoCR/modelo-prediccion-liga-mx/actions/workflows/ci.yml)
+
 Modelo de Regresión de Poisson para predecir resultados de partidos de fútbol basado en Dixon & Coles (1997).
 
 **Autores:** 
